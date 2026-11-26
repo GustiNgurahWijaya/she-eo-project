@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #3E000D;
+  --color-sand: #FEEDD3;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #FEEDD3;
+  color: #3E000D;
+  /* Mencegah getar / lag saat rendering elemen bergerak */
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Mengaktifkan Hardware Acceleration (GPU) untuk semua kartu dan gambar agar scroll super smooth */
+img, button, [class*="rounded-"] {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
